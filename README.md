@@ -11,6 +11,7 @@ sell signals on stacked axes in one chart. A popup shows all values of the day u
 - [React chart library](https://gigasoft.com/react-chart-library), what the library does
 - [proessentials-react on npm](https://www.npmjs.com/package/proessentials-react)
 - [React 3D surface, heatmap and candlestick examples](https://github.com/GigasoftInc/proessentials-js-react-charts), four charts that share React state
+- [React real-time heatmap](https://github.com/GigasoftInc/react-realtime-heatmap-spectrogram-proessentials), live audio spectrogram with microphone
 - A similar chart in C#: [WPF](https://github.com/GigasoftInc/wpf-chart-financial-ohlc-trading-signals-proessentials),
   [WinForms](https://github.com/GigasoftInc/winforms-chart-financial-ohlc-trading-signals-studies-proessentials),
   [WinUI](https://github.com/GigasoftInc/winui-chart-financial-ohlc-trading-signals-proessentials)
