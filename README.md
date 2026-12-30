@@ -16,6 +16,8 @@ sell signals on stacked axes in one chart. A popup shows all values of the day u
 - [React 3D surface chart](https://github.com/GigasoftInc/react-3d-surface-chart-webgpu-proessentials), 1.8 million points on WebGPU, or your own picture
 - [React high performance chart](https://github.com/GigasoftInc/react-fastest-high-performance-chart-webgpu-proessentials), 100 million points, all new in every frame
 - [React CT and MRI viewer](https://github.com/GigasoftInc/react-ct-mri-dicom-nifti-viewer-proessentials), opens DICOM and NIfTI, with 3D, slices, profile and histogram
+- [React LiDAR viewer](https://github.com/GigasoftInc/react-lidar-point-cloud-viewer-las-laz-proessentials), opens LAS and LAZ, with map and cross section
+- [React 3D weather radar](https://github.com/GigasoftInc/react-nexrad-3d-weather-radar-viewer-proessentials), live NEXRAD scans, storms in 3D
 - A similar chart in C#: [WPF](https://github.com/GigasoftInc/wpf-chart-financial-ohlc-trading-signals-proessentials),
   [WinForms](https://github.com/GigasoftInc/winforms-chart-financial-ohlc-trading-signals-studies-proessentials),
   [WinUI](https://github.com/GigasoftInc/winui-chart-financial-ohlc-trading-signals-proessentials)
